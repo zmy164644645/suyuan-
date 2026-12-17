@@ -1,0 +1,15 @@
+{
+  "name": "ftz-trace-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "联盟链后端服务（Node.js）",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node ceshiBackend.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

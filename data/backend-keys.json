@@ -1,0 +1,17 @@
+{
+  "N1": {
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAPjdt3CsNnIXVhsVmZP2AWJxfVmXGNV4SJZZKCpZtm9A=\n-----END PUBLIC KEY-----\n",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIHp85tqoo/PFmbLo280DkHIy7VEuLXvxmTQJkL1hohKQ\n-----END PRIVATE KEY-----\n",
+    "publicKeyBase64": "MCowBQYDK2VwAyEAPjdt3CsNnIXVhsVmZP2AWJxfVmXGNV4SJZZKCpZtm9A="
+  },
+  "N2": {
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAp3x2u88e62VWmvC7tUEkSnTg/sET8wvDCbi5QGKx/cc=\n-----END PUBLIC KEY-----\n",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIAPZRM14IPHJPzSHXIKZSF0sfMhy5Sp2aVF3eFE2GTSG\n-----END PRIVATE KEY-----\n",
+    "publicKeyBase64": "MCowBQYDK2VwAyEAp3x2u88e62VWmvC7tUEkSnTg/sET8wvDCbi5QGKx/cc="
+  },
+  "N3": {
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA1xbTG/tXT15P09a/wFlE8Px9WBJicnjV351phhrR08A=\n-----END PUBLIC KEY-----\n",
+    "privateKey": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIE/RLc51P6c5qYC0jZEu+tfWluGUtO2SLOQowYoOEPCU\n-----END PRIVATE KEY-----\n",
+    "publicKeyBase64": "MCowBQYDK2VwAyEA1xbTG/tXT15P09a/wFlE8Px9WBJicnjV351phhrR08A="
+  }
+}

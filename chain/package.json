@@ -1,0 +1,17 @@
+{
+  "name": "ftz-trace-chain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "联盟链账本层：Solidity 合约 + Hardhat 本地网络",
+  "scripts": {
+    "node": "hardhat node --hostname 127.0.0.1 --port 8545",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "ethers": "^6.13.4",
+    "hardhat": "^2.22.17"
+  }
+}

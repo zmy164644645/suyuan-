@@ -1,0 +1,49 @@
+{
+  "name": "ftz-blockchain-trace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "基于联盟链（Hardhat Network + Solidity）的自贸港跨境商品溯源与存证系统，五成员各自持链上账户，MySQL 为可选索引层",
+  "keywords": [
+    "blockchain",
+    "hardhat",
+    "solidity",
+    "evm",
+    "traceability",
+    "free-trade-port",
+    "mysql"
+  ],
+  "scripts": {
+    "start": "node backend/start.js",
+    "start:no-db": "node backend/start.js --no-db",
+    "start:reset": "node backend/start.js --reset",
+    "chain": "npm --prefix chain run node",
+    "chain:compile": "npm --prefix chain run compile",
+    "chain:deploy": "npm --prefix chain run deploy",
+    "chain:test": "npm --prefix chain run test",
+    "dev:front": "vite",
+    "build:front": "vite build",
+    "preview:front": "vite preview --port 4173",
+    "seed": "node backend/seed/seed.js",
+    "db:init": "node backend/db/init.js",
+    "db:sync": "node backend/db/init.js --sync",
+    "db:rebuild": "node backend/db/init.js --rebuild",
+    "db:stats": "node backend/db/init.js --stats",
+    "db:drop": "node backend/db/init.js --drop",
+    "test": "node --test test/unit.test.js test/e2e.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "mysql2": "^3.26.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "puppeteer-core": "^23.11.1",
+    "vite": "^5.4.21"
+  }
+}

@@ -1,0 +1,45 @@
+════════════════════════════════════════════════════════════════════
+                    海 运 提 单
+              BILL OF LADING (ORIGINAL)
+════════════════════════════════════════════════════════════════════
+
+提单号 B/L No.        : BL2026MY0087
+承运人 Carrier        : COSCO SHIPPING LINES CO., LTD.
+订舱号 Booking No.    : 042E-88231
+签发地点/日期         : Port Klang, 2026-11-05
+
+────────────────────────────────────────────────────────────────────
+ 托运人 SHIPPER
+   Durian Hill Plantation Sdn. Bhd.
+   Lot 217, Jalan Raub, 27600 Raub, Pahang, Malaysia
+────────────────────────────────────────────────────────────────────
+ 收货人 CONSIGNEE
+   TO ORDER OF HAINAN YOUXUAN CROSS-BORDER COMMODITY CO., LTD.
+────────────────────────────────────────────────────────────────────
+ 通知方 NOTIFY PARTY
+   Hainan Youxuan Cross-border Commodity Co., Ltd.
+   海南省洋浦经济开发区保税港区综合楼 A 座 908
+────────────────────────────────────────────────────────────────────
+ 船名/航次 VESSEL/VOYAGE : COSCO XING WANG / 042E
+ 装货港 PORT OF LOADING  : PORT KLANG, MALAYSIA
+ 卸货港 PORT OF DISCHARGE: YANGPU, HAINAN, CHINA
+ 开航日 SHIPPED ON BOARD: 2026-11-05
+────────────────────────────────────────────────────────────────────
+ 箱号/封志号 CONTAINER/SEAL
+   CSLU2288741 / CN9930215     40' REEFER
+   CSLU2288742 / CN9930216     40' REEFER
+────────────────────────────────────────────────────────────────────
+ 货物描述 DESCRIPTION OF GOODS
+   FROZEN MUSANG KING DURIAN PULP
+   冷冻猫山王榴莲果肉
+   1,200 CARTONS
+   毛重 GROSS WEIGHT: 6,480.00 KGS
+   温度设定: -18°C (CARRIER SET POINT)
+────────────────────────────────────────────────────────────────────
+ 运费 FREIGHT: PREPAID
+ 装船备注: 全程冷链，温度记录仪随箱（编号 TR-2026-1105-A）
+────────────────────────────────────────────────────────────────────
+
+ 全程提单，凭正本或电放保函提货。
+ 承运人签章 ______________________
+════════════════════════════════════════════════════════════════════

@@ -1,0 +1,24 @@
+{
+  "haiguan": {
+    "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAPjdt3CsNnIXVhsVmZP2AWJxfVmXGNV4SJZZKCpZtm9A=\n-----END PUBLIC KEY-----\n",
+    "yunxuHuanjie": [
+      "baoguan_heyan",
+      "haiguan_fangxing"
+    ]
+  },
+  "gongyingshang": {
+    "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAp3x2u88e62VWmvC7tUEkSnTg/sET8wvDCbi5QGKx/cc=\n-----END PUBLIC KEY-----\n",
+    "yunxuHuanjie": [
+      "chuchang_beian",
+      "haiwai_fahu"
+    ]
+  },
+  "wuliu": {
+    "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA1xbTG/tXT15P09a/wFlE8Px9WBJicnjV351phhrR08A=\n-----END PUBLIC KEY-----\n",
+    "yunxuHuanjie": [
+      "haiyun_yunshu",
+      "baoshui_ruku",
+      "wenkong_xunjian"
+    ]
+  }
+}

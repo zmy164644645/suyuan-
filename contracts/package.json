@@ -1,0 +1,22 @@
+{
+  "name": "blockchaindemo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./index.js",
+    "node:gongyingshang": "node ./index.js --juese gongyingshang --p2p 2727 --api 3001",
+    "node:wuliu": "node ./index.js --juese wuliu --p2p 2728 --api 3002 --peers 127.0.0.1:2727",
+    "node:haiguan": "node ./index.js --juese haiguan --p2p 2729 --api 3003 --peers 127.0.0.1:2727,127.0.0.1:2728",
+    "shuru": "node ./shuruShanglian.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "vorpal": "^1.12.0"
+  }
+}

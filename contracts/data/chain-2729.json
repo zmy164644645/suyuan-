@@ -1,0 +1,1071 @@
+[
+  {
+    "index": 0,
+    "previousHash": "0",
+    "timestamp": 1508270000000,
+    "data": "first block",
+    "hash": "000b46a619521114027f1ec029fb1c2183dc8605cc7faf8a8a8a92fb828df7ab",
+    "nonce": 1030
+  },
+  {
+    "index": 1,
+    "previousHash": "000b46a619521114027f1ec029fb1c2183dc8605cc7faf8a8a8a92fb828df7ab",
+    "timestamp": 1796370646894,
+    "data": {
+      "id": "TXMX8OPA0TDEE4CD",
+      "type": "PRODUCT_REGISTER",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "FTZ-2026-0001",
+        "name": "新西兰 A2 婴幼儿配方奶粉",
+        "hsCode": "1901.10.00",
+        "originCountry": "新西兰",
+        "batchNo": "NZ2026-0518",
+        "manufacturer": "Fonterra Co-operative Group",
+        "importer": "海南环球优品供应链有限公司",
+        "spec": "900g × 6 罐/箱",
+        "quantity": "12000",
+        "unit": "箱"
+      },
+      "timestamp": 1796370646781,
+      "nonce": "215ee15e-e4b5-4231-8e12-1b27a26ebe9c",
+      "signature": "9b58407eb8988cbae60c47b3d5297f09b43b7e9026a368bd5536b3f5c8e0a7e36171df54e438afe334c5d04b8c555bab9ccd11820bb182a289241754db32890a"
+    },
+    "hash": "000639a191ec399df6f8eae855f550d268031ed811fdf20a54ca0dfdf26f474e",
+    "nonce": 841
+  },
+  {
+    "index": 2,
+    "previousHash": "000639a191ec399df6f8eae855f550d268031ed811fdf20a54ca0dfdf26f474e",
+    "timestamp": 1796370646909,
+    "data": {
+      "id": "TXMX8OPA0W8932A4",
+      "type": "PRODUCT_REGISTER",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "FTZ-2026-0002",
+        "name": "越南 高山阿拉比卡咖啡豆",
+        "hsCode": "0901.21.00",
+        "originCountry": "越南",
+        "batchNo": "VN2026-042",
+        "manufacturer": "Trung Nguyen Coffee JSC",
+        "importer": "海南海丝国际贸易有限公司",
+        "spec": "60kg/袋",
+        "quantity": "800",
+        "unit": "袋"
+      },
+      "timestamp": 1796370646784,
+      "nonce": "84ce0a60-48e7-4de4-ac60-e7b9ee9195e2",
+      "signature": "1fd21395d4a84538d4842a3ac80698db0db81f4e5114a76e617f6091e99a3e79bc4b6f7baf51011b13ef2ef60d148fa4abba4988a33b9d40f09aa69be15cf102"
+    },
+    "hash": "000e3e57cb0426b7a9c08b0c6e05d8bc796c3f4135a9b8e9542cb5f57e1a290d",
+    "nonce": 283
+  },
+  {
+    "index": 3,
+    "previousHash": "000e3e57cb0426b7a9c08b0c6e05d8bc796c3f4135a9b8e9542cb5f57e1a290d",
+    "timestamp": 1796370646940,
+    "data": {
+      "id": "TXMX8OPA0X5C4893",
+      "type": "PRODUCT_REGISTER",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "FTZ-2026-0003",
+        "name": "泰国 金枕头榴莲冻肉",
+        "hsCode": "0811.90.00",
+        "originCountry": "泰国",
+        "batchNo": "TH2026-077",
+        "manufacturer": "Thai Frozen Fruits Co., Ltd.",
+        "importer": "海南环球优品供应链有限公司",
+        "spec": "20kg/箱",
+        "quantity": "2400",
+        "unit": "箱"
+      },
+      "timestamp": 1796370646785,
+      "nonce": "d83c5be0-5902-4c9b-91a8-66f08426c452",
+      "signature": "872d452f1c82c53a2a22857902f55e8d24392435b22bea276d500d8b1e34ffd47d080c348eaba4c44baf7b15370ff56618cdec5f37506f2df7f4988d12c23d01"
+    },
+    "hash": "000ccd2f680229a250feaed8db412a9d46e03f0d3298bbd5e879264c2e1de0a3",
+    "nonce": 3473
+  },
+  {
+    "index": 4,
+    "previousHash": "000ccd2f680229a250feaed8db412a9d46e03f0d3298bbd5e879264c2e1de0a3",
+    "timestamp": 1796370646967,
+    "data": {
+      "id": "TXMX8OPA5O660B65",
+      "type": "TRACE_EVENT",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "productId": "FTZ-2026-0001",
+        "eventType": "chuchang_beian",
+        "location": "新西兰怀卡托乳品工厂",
+        "description": "批次 NZ2026-0518 完成生产备案，赋予批次追溯码",
+        "dataHash": ""
+      },
+      "timestamp": 1796370646956,
+      "nonce": "d976dafe-6860-4c9c-b3d0-f52d4000820e",
+      "signature": "22f1f46c2f3f198205c8a17e1baf941c247b1b741b83bb307b5413e8d242b9ab9db6c929e45c5bacca8fc68f01e48926dd6c7929d03f306270b21e5b6d563705"
+    },
+    "hash": "000deba812e6aa26bce000355349e78bbb14c6ba12a192a334948f91f0498012",
+    "nonce": 1224
+  },
+  {
+    "index": 5,
+    "previousHash": "000deba812e6aa26bce000355349e78bbb14c6ba12a192a334948f91f0498012",
+    "timestamp": 1796370646984,
+    "data": {
+      "id": "TXMX8OPA5P165072",
+      "type": "TRACE_EVENT",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "productId": "FTZ-2026-0002",
+        "eventType": "chuchang_beian",
+        "location": "越南邦美蜀咖啡庄园",
+        "description": "批次 VN2026-042 完成生产备案，赋予批次追溯码",
+        "dataHash": ""
+      },
+      "timestamp": 1796370646957,
+      "nonce": "3eb3d129-b400-4596-ad66-f6c89ac1c3a3",
+      "signature": "07e8df637471be36141708b1b812e3178d7fa9fdc2c174ef0e22d302075ad4f5fd908c8e74bdf972e7a3eb59ba37b8c7544f8764b6a3c0e064b1fb8d46644108"
+    },
+    "hash": "0008660af1bd81f3bef3cce106ba36a9485f9f674f8b567b12f911096f9e1f45",
+    "nonce": 1180
+  },
+  {
+    "index": 6,
+    "previousHash": "0008660af1bd81f3bef3cce106ba36a9485f9f674f8b567b12f911096f9e1f45",
+    "timestamp": 1796370647015,
+    "data": {
+      "id": "TXMX8OPA5QB0B958",
+      "type": "TRACE_EVENT",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "productId": "FTZ-2026-0003",
+        "eventType": "chuchang_beian",
+        "location": "泰国尖竹汶榴莲加工厂",
+        "description": "批次 TH2026-077 完成生产备案，赋予批次追溯码",
+        "dataHash": ""
+      },
+      "timestamp": 1796370646958,
+      "nonce": "dbb2cda5-ea9c-45bf-a7d7-c7bd697a068b",
+      "signature": "250922e7d5f15346e2be7365887f6966c0aef96ef6de55411427d81d4e887f35a89ebe2b23cc18884bbb7ce9361abdd3458eb28401647282618df48af8377d00"
+    },
+    "hash": "000ed9a0a20d592476002b3d56708e3849294472fb6fe667f9a556218aa03a11",
+    "nonce": 2399
+  },
+  {
+    "index": 7,
+    "previousHash": "000ed9a0a20d592476002b3d56708e3849294472fb6fe667f9a556218aa03a11",
+    "timestamp": 1796370647031,
+    "data": {
+      "id": "TXMX8OPA7N3316A1",
+      "type": "TRACE_EVENT",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "productId": "FTZ-2026-0001",
+        "eventType": "haiwai_fahu",
+        "location": "奥克兰港",
+        "description": "完成装船启运，提单号 COSCO-NZ-88213",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647027,
+      "nonce": "02a056f7-9234-445b-8059-e1a60b2db6a2",
+      "signature": "fc310c8aa103fcc631c4d2ba333c99c96249abd3aab9fc6806d55b4636ce243cae40e2aba99334a9944aa3e401f3d3c8ef47965e06eb7ff70f58172f9611450a"
+    },
+    "hash": "000f0594e5c939fdcba0e88397f2dfc195f5d1de2071d6cc04196f98050632dd",
+    "nonce": 42
+  },
+  {
+    "index": 8,
+    "previousHash": "000f0594e5c939fdcba0e88397f2dfc195f5d1de2071d6cc04196f98050632dd",
+    "timestamp": 1796370647083,
+    "data": {
+      "id": "TXMX8OPA7NB76C85",
+      "type": "TRACE_EVENT",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "productId": "FTZ-2026-0002",
+        "eventType": "haiwai_fahu",
+        "location": "胡志明港",
+        "description": "完成装船启运，提单号 MSKU-VN-45120",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647027,
+      "nonce": "e296574b-761b-43d7-9039-154b7e836365",
+      "signature": "b72573e054776e3a04de5668b42da7881048156dde867f8d8ba3934b5c4f7be8a4d8f1aadcbc269539a16c96fc2b46baaf6e9f1c8b77a94c3caab21ac82fa10c"
+    },
+    "hash": "000f6a58dca27ea849e77035c38c5412a08935d1b0caa11180940a543623d13c",
+    "nonce": 12073
+  },
+  {
+    "index": 9,
+    "previousHash": "000f6a58dca27ea849e77035c38c5412a08935d1b0caa11180940a543623d13c",
+    "timestamp": 1796370647111,
+    "data": {
+      "id": "TXMX8OPA7O25281C",
+      "type": "TRACE_EVENT",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "productId": "FTZ-2026-0003",
+        "eventType": "haiwai_fahu",
+        "location": "林查班港",
+        "description": "完成装船启运，提单号 EMCU-TH-77031",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647028,
+      "nonce": "029afb77-471f-4ce9-aadd-9a483b01ae09",
+      "signature": "46dd6ab862ede937c3889525e61481b49f7a5b5379aa861a6c09e2d91b02fb729f55ac8982e8e31a6f95e487202b6d0c8f835cedf93897015f66f177f3070c0f"
+    },
+    "hash": "000c144033e4b59f20bb29a874c321b954047ddf542d773da15f16647b0f0ee9",
+    "nonce": 5520
+  },
+  {
+    "index": 10,
+    "previousHash": "000c144033e4b59f20bb29a874c321b954047ddf542d773da15f16647b0f0ee9",
+    "timestamp": 1796370647237,
+    "data": {
+      "id": "TXMX8OPAAB48BC91",
+      "type": "TRACE_EVENT",
+      "senderId": "N3",
+      "senderName": "洋浦港务物流集团有限公司",
+      "senderRole": "LOGISTICS",
+      "payload": {
+        "productId": "FTZ-2026-0001",
+        "eventType": "haiyun_yunshu",
+        "location": "国际海运航线",
+        "description": "由 奥克兰港 启运，海运至洋浦港",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647123,
+      "nonce": "6c9f3f3c-d53f-4aac-b1c3-e4bf59355e02",
+      "signature": "ba8970fa9ce642e95b94d863d9d9e327b0f4bc37909a9470b213ee8ab3619c90cffbf4917bf1382358a48602b332b41d38f617849eaa8ef4dd47adedc9dd230f"
+    },
+    "hash": "00082a90457d51bd32d6bfe8acce2fd0c8a291ce62136ce6e86b8b4a9d1bd821",
+    "nonce": 1156
+  },
+  {
+    "index": 11,
+    "previousHash": "00082a90457d51bd32d6bfe8acce2fd0c8a291ce62136ce6e86b8b4a9d1bd821",
+    "timestamp": 1796370647260,
+    "data": {
+      "id": "TXMX8OPAAB2CAE6C",
+      "type": "TRACE_EVENT",
+      "senderId": "N3",
+      "senderName": "洋浦港务物流集团有限公司",
+      "senderRole": "LOGISTICS",
+      "payload": {
+        "productId": "FTZ-2026-0002",
+        "eventType": "haiyun_yunshu",
+        "location": "国际海运航线",
+        "description": "由 胡志明港 启运，海运至洋浦港",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647123,
+      "nonce": "9af661ae-08d0-4933-93a6-26af55b0d98a",
+      "signature": "847936424d0cef90588caf8150f9a462bcca0a88742fd97260690ec07e898607c16e02d6bf12ddbb7c0075f7319aad58274b78e386f04f06a370c4537b216504"
+    },
+    "hash": "00016c1c72ba1ca8fa0496bbb6428bb91e0e85f8d4d3572a63cb3e1ce0080577",
+    "nonce": 1020
+  },
+  {
+    "index": 12,
+    "previousHash": "00016c1c72ba1ca8fa0496bbb6428bb91e0e85f8d4d3572a63cb3e1ce0080577",
+    "timestamp": 1796370647289,
+    "data": {
+      "id": "TXMX8OPAACBB09A9",
+      "type": "TRACE_EVENT",
+      "senderId": "N3",
+      "senderName": "洋浦港务物流集团有限公司",
+      "senderRole": "LOGISTICS",
+      "payload": {
+        "productId": "FTZ-2026-0003",
+        "eventType": "haiyun_yunshu",
+        "location": "国际海运航线",
+        "description": "由 林查班港 启运，海运至洋浦港",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647124,
+      "nonce": "082da13e-d44b-49dc-9b5d-05ac85816f3b",
+      "signature": "58f4012ec051f220ac4ce19375352f23bdd3a73665344fa7fddec3ba33e3c64230c9abd5955976d2737343e586e16d6a70382e6a4bdae3b2eff6fb92f5fc190a"
+    },
+    "hash": "00072da8cf6ba0ffbf2ffe45d7d19fd6d4b5bbe3938d3ab57719c11204018868",
+    "nonce": 624
+  },
+  {
+    "index": 13,
+    "previousHash": "00072da8cf6ba0ffbf2ffe45d7d19fd6d4b5bbe3938d3ab57719c11204018868",
+    "timestamp": 1796370647321,
+    "data": {
+      "id": "TXMX8OPAFJ57847C",
+      "type": "TRACE_EVENT",
+      "senderId": "N3",
+      "senderName": "洋浦港务物流集团有限公司",
+      "senderRole": "LOGISTICS",
+      "payload": {
+        "productId": "FTZ-2026-0001",
+        "eventType": "baoshui_ruku",
+        "location": "洋浦保税仓 A3-01",
+        "description": "整批入保税仓，温控与货位信息同步上链",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647311,
+      "nonce": "8ff4d7a7-f00f-4d14-b6a0-00f0c30bdda8",
+      "signature": "1290138df947d7413a1dfeb4a8345c9c5c4e4f7a1701798778e71f7679c5da216a0adbb869ee2bec00ca4362e12c4d55733bf52fd452144c0cf20659f87ccc0c"
+    },
+    "hash": "00003848e48181ab34d272dafbd813fa0ade22954d2d3c6ba0827ad16e1930c9",
+    "nonce": 533
+  },
+  {
+    "index": 14,
+    "previousHash": "00003848e48181ab34d272dafbd813fa0ade22954d2d3c6ba0827ad16e1930c9",
+    "timestamp": 1796370647368,
+    "data": {
+      "id": "TXMX8OPAFKD6DBB4",
+      "type": "TRACE_EVENT",
+      "senderId": "N3",
+      "senderName": "洋浦港务物流集团有限公司",
+      "senderRole": "LOGISTICS",
+      "payload": {
+        "productId": "FTZ-2026-0002",
+        "eventType": "baoshui_ruku",
+        "location": "洋浦保税仓 B2-07",
+        "description": "整批入保税仓，温控与货位信息同步上链",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647312,
+      "nonce": "e9f33e9c-ae6d-4084-b48b-048747a77eb9",
+      "signature": "423d3cfd4167fe2ebc6e1f7db5002105e9d3cd47a9d97f674434eaa0dbaf8babc64918add69e717557ad45a19c5bb627b9ffe8a1303f632029dba8151b3c430f"
+    },
+    "hash": "0008c4e3b8978f5b03c6beacc0efeac2865ef615a0d90d90b92549ca7e7e7ff4",
+    "nonce": 5300
+  },
+  {
+    "index": 15,
+    "previousHash": "0008c4e3b8978f5b03c6beacc0efeac2865ef615a0d90d90b92549ca7e7e7ff4",
+    "timestamp": 1796370647398,
+    "data": {
+      "id": "TXMX8OPAFK98E598",
+      "type": "TRACE_EVENT",
+      "senderId": "N3",
+      "senderName": "洋浦港务物流集团有限公司",
+      "senderRole": "LOGISTICS",
+      "payload": {
+        "productId": "FTZ-2026-0003",
+        "eventType": "baoshui_ruku",
+        "location": "洋浦保税仓 C1-12",
+        "description": "整批入保税仓，温控与货位信息同步上链",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647312,
+      "nonce": "df3d5bb4-b3fd-484f-bba2-762568a5dae6",
+      "signature": "197de7010b486e1a4c29b86af4846d91aa95c038b59d52ff86013b99e05f6b58f190d5a8969960356f24c0220d265d7270f268875bdf67b817657f4fc7097f0c"
+    },
+    "hash": "000baabaefe3130d09dc0c7879525c7a8d5bbbccdd6f184205df03aefc7514c9",
+    "nonce": 2468
+  },
+  {
+    "index": 16,
+    "previousHash": "000baabaefe3130d09dc0c7879525c7a8d5bbbccdd6f184205df03aefc7514c9",
+    "timestamp": 1796370647417,
+    "data": {
+      "id": "TXMX8OPAID8873B5",
+      "type": "TRACE_EVENT",
+      "senderId": "N3",
+      "senderName": "洋浦港务物流集团有限公司",
+      "senderRole": "LOGISTICS",
+      "payload": {
+        "productId": "FTZ-2026-0001",
+        "eventType": "wenkong_xunjian",
+        "location": "洋浦保税仓 A3-01",
+        "description": "温控巡检正常，温度与湿度记录已上链",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647413,
+      "nonce": "92e8fdfb-9264-4e5c-9ee4-27320e770fea",
+      "signature": "ebcc846e8e6aa2c3a211424adb051f11e33257ae26acd941c76b4c012ab820fd8eb9190bfa9184f5f21452955357eded5c0b131ab9fe49286e70e56cf1999a04"
+    },
+    "hash": "000fc0c2d073624e8ad20525be274f09a345f9828b987d266d2419f6a26d2940",
+    "nonce": 109
+  },
+  {
+    "index": 17,
+    "previousHash": "000fc0c2d073624e8ad20525be274f09a345f9828b987d266d2419f6a26d2940",
+    "timestamp": 1796370647458,
+    "data": {
+      "id": "TXMX8OPAIEF27461",
+      "type": "TRACE_EVENT",
+      "senderId": "N3",
+      "senderName": "洋浦港务物流集团有限公司",
+      "senderRole": "LOGISTICS",
+      "payload": {
+        "productId": "FTZ-2026-0002",
+        "eventType": "wenkong_xunjian",
+        "location": "洋浦保税仓 B2-07",
+        "description": "温控巡检正常，温度与湿度记录已上链",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647414,
+      "nonce": "59f6f984-db73-499c-8742-8aeeba7555b4",
+      "signature": "86750451f30f820141687e6cc744eb00e07c9c2bc1d05598e88c9e0739860b6c21fff25e9dae83e93573d8902b803447eed9fc16e03d4f64ffb1456803e75109"
+    },
+    "hash": "00077b2510a6f0d7d74b08f9bbdc8a9d1e638031cc2a720712d7502b9157830f",
+    "nonce": 7850
+  },
+  {
+    "index": 18,
+    "previousHash": "00077b2510a6f0d7d74b08f9bbdc8a9d1e638031cc2a720712d7502b9157830f",
+    "timestamp": 1796370647471,
+    "data": {
+      "id": "TXMX8OPAIE14E373",
+      "type": "TRACE_EVENT",
+      "senderId": "N3",
+      "senderName": "洋浦港务物流集团有限公司",
+      "senderRole": "LOGISTICS",
+      "payload": {
+        "productId": "FTZ-2026-0003",
+        "eventType": "wenkong_xunjian",
+        "location": "洋浦保税仓 C1-12",
+        "description": "温控巡检正常，温度与湿度记录已上链",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647414,
+      "nonce": "e35ab6eb-7d88-4d59-b2a1-eaae0d5cb3a2",
+      "signature": "f15cb01a439b3299d7a864f70679f9040fe1af123ede274ef5e607693b33f24e24fcedf732ab104d4b8a9b8dc268b6e547a331bab9b045ba5b5bd88f0ec1580f"
+    },
+    "hash": "0002daa4b405affd7c94ce5a1b8110438b0db2797f462a851549a11d50353ad3",
+    "nonce": 323
+  },
+  {
+    "index": 19,
+    "previousHash": "0002daa4b405affd7c94ce5a1b8110438b0db2797f462a851549a11d50353ad3",
+    "timestamp": 1796370647632,
+    "data": {
+      "id": "TXMX8OPAL5784F31",
+      "type": "TRACE_EVENT",
+      "senderId": "N1",
+      "senderName": "海口海关（洋浦分局）",
+      "senderRole": "CUSTOMS",
+      "payload": {
+        "productId": "FTZ-2026-0001",
+        "eventType": "baoguan_heyan",
+        "location": "海口海关洋浦分局申报大厅",
+        "description": "报关单证核验通过，原产地证书与随附单证一致",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647513,
+      "nonce": "cf993306-0e72-413c-b273-1548c9669fd8",
+      "signature": "2d4f5e170bd5921c943b830f5700addf23862b792d19f41e539a7b05242f4fcc8cee82176162bd6abb4299a5f77975b0bb664a99308a42e47da94f4a8bd48f04"
+    },
+    "hash": "00030829bf1eeb9683333e2c344e1fa9f851cb79343cd5cc02dfde37fed5c675",
+    "nonce": 2461
+  },
+  {
+    "index": 20,
+    "previousHash": "00030829bf1eeb9683333e2c344e1fa9f851cb79343cd5cc02dfde37fed5c675",
+    "timestamp": 1796370647651,
+    "data": {
+      "id": "TXMX8OPAL66417B4",
+      "type": "TRACE_EVENT",
+      "senderId": "N1",
+      "senderName": "海口海关（洋浦分局）",
+      "senderRole": "CUSTOMS",
+      "payload": {
+        "productId": "FTZ-2026-0002",
+        "eventType": "baoguan_heyan",
+        "location": "海口海关洋浦分局申报大厅",
+        "description": "报关单证核验通过，原产地证书与随附单证一致",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647514,
+      "nonce": "8baea6d4-c5bc-4925-91bd-9664fa592a4d",
+      "signature": "e499c8a328170b1b3b7abe34f23ca5ffe5c79550ffbfae277b7064daa824bf932a5c6f5ad460d52bc0a7dd56e0ec8e7745022a6532faa9bd6d7934332d42d308"
+    },
+    "hash": "00062fee64ae8e6238e37db6fbb6001fb73379ae8e5f137f39f7aa8c9272d0a4",
+    "nonce": 2348
+  },
+  {
+    "index": 21,
+    "previousHash": "00062fee64ae8e6238e37db6fbb6001fb73379ae8e5f137f39f7aa8c9272d0a4",
+    "timestamp": 1796370647683,
+    "data": {
+      "id": "TXMX8OPAL63A7C8F",
+      "type": "TRACE_EVENT",
+      "senderId": "N1",
+      "senderName": "海口海关（洋浦分局）",
+      "senderRole": "CUSTOMS",
+      "payload": {
+        "productId": "FTZ-2026-0003",
+        "eventType": "baoguan_heyan",
+        "location": "海口海关洋浦分局申报大厅",
+        "description": "报关单证核验通过，原产地证书与随附单证一致",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647514,
+      "nonce": "dd6315e2-ce00-405c-b903-123285ca4ac4",
+      "signature": "2baf9f70e5d08127e34dff1e3c776787a52b371d1bd682812506563d7b50d638af52ff1a2a5455c5afff2050c88c403384f47d95b903df4f3603e5782d054207"
+    },
+    "hash": "000e28928924a332f94e2268e912545c430c05b97fff9abf23786c645fc48bbe",
+    "nonce": 7105
+  },
+  {
+    "index": 22,
+    "previousHash": "000e28928924a332f94e2268e912545c430c05b97fff9abf23786c645fc48bbe",
+    "timestamp": 1796370647709,
+    "data": {
+      "id": "TXMX8OPAQ9F6502B",
+      "type": "TRACE_EVENT",
+      "senderId": "N1",
+      "senderName": "海口海关（洋浦分局）",
+      "senderRole": "CUSTOMS",
+      "payload": {
+        "productId": "FTZ-2026-0001",
+        "eventType": "haiguan_fangxing",
+        "location": "洋浦保税港区卡口",
+        "description": "单证审核与现场查验通过，海关予以放行",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647697,
+      "nonce": "66a4aa13-0346-4890-ad37-3df250be3917",
+      "signature": "3c2c6ca8b9f49592319962d04e2c20584616e971f219dbc656012527de276152f33fe32484b2c977db40a30e3ace9784317f8b58120febce8a8983963e92ba02"
+    },
+    "hash": "000efc5b6bf6d0c732eeac6debe3649a427a72e7c084e626e7b532e80a5c553c",
+    "nonce": 3046
+  },
+  {
+    "index": 23,
+    "previousHash": "000efc5b6bf6d0c732eeac6debe3649a427a72e7c084e626e7b532e80a5c553c",
+    "timestamp": 1796370647737,
+    "data": {
+      "id": "TXMX8OPAQ9A51CEC",
+      "type": "TRACE_EVENT",
+      "senderId": "N1",
+      "senderName": "海口海关（洋浦分局）",
+      "senderRole": "CUSTOMS",
+      "payload": {
+        "productId": "FTZ-2026-0002",
+        "eventType": "haiguan_fangxing",
+        "location": "洋浦保税港区卡口",
+        "description": "单证审核与现场查验通过，海关予以放行",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647697,
+      "nonce": "2b79d083-634b-4b0d-81b7-1dfd4b900646",
+      "signature": "29a0029aaaf07787f1297e317aa5eedae6d8cd38a64c0a0986749e8e5f1da27b9e5f8733622d1dece071606b777b5ac5cfe4ab4eac4c2f88427e928850eb1806"
+    },
+    "hash": "0008c8a7e4d429e070117508351d6cddbcf2cafb48462c0ab1701fdf41b7f430",
+    "nonce": 5765
+  },
+  {
+    "index": 24,
+    "previousHash": "0008c8a7e4d429e070117508351d6cddbcf2cafb48462c0ab1701fdf41b7f430",
+    "timestamp": 1796370647754,
+    "data": {
+      "id": "TXMX8OPAQAB596C2",
+      "type": "TRACE_EVENT",
+      "senderId": "N1",
+      "senderName": "海口海关（洋浦分局）",
+      "senderRole": "CUSTOMS",
+      "payload": {
+        "productId": "FTZ-2026-0003",
+        "eventType": "haiguan_fangxing",
+        "location": "洋浦保税港区卡口",
+        "description": "单证审核与现场查验通过，海关予以放行",
+        "dataHash": ""
+      },
+      "timestamp": 1796370647698,
+      "nonce": "af3ee87b-fd6c-4e98-b08c-a34927c712a0",
+      "signature": "b3e30050dbc86192c002cefec01812dad04553a8694b8dc4064f5c81c3d3e232469d5ed0f4b930aa90f2bff51b4efc827ebb0af50ca3be2e157c04656d1b8e07"
+    },
+    "hash": "00075f6063d1c8a9cf108521822a3c9093695238360269109c1c7d187ef9da9e",
+    "nonce": 2818
+  },
+  {
+    "index": 25,
+    "previousHash": "00075f6063d1c8a9cf108521822a3c9093695238360269109c1c7d187ef9da9e",
+    "timestamp": 1796370647827,
+    "data": {
+      "id": "TXMX8OPAS87EA726",
+      "type": "EVIDENCE_ANCHOR",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "fileName": "原产地证书-FTZ-2026-0001.pdf",
+        "fileSize": 186240,
+        "fileHash": "1ebf5f352a04d521973d3aff102dfe439cbc890ee205865d22486e97e399238a",
+        "category": "原产地证书",
+        "productId": "FTZ-2026-0001",
+        "note": "新西兰 A2 婴幼儿配方奶粉 批次 NZ2026-0518 的原产地证书"
+      },
+      "timestamp": 1796370647768,
+      "nonce": "d44e30cd-71b6-4ebd-b6ca-f16b230bd491",
+      "signature": "412b386eece83a596a3a5d9a97be16807e85635c9f3b5e97661e9ff7bb0e2670dc2e0f0542f8523d42841154cbface56434fa05260c40d42d489d08aa993c20e"
+    },
+    "hash": "000b7b80778944c8cb9ae0f0142aac3138e7bf8ba77c1e2156987435b74794df",
+    "nonce": 18123
+  },
+  {
+    "index": 26,
+    "previousHash": "000b7b80778944c8cb9ae0f0142aac3138e7bf8ba77c1e2156987435b74794df",
+    "timestamp": 1796370647840,
+    "data": {
+      "id": "TXMX8OPAS99622CF",
+      "type": "EVIDENCE_ANCHOR",
+      "senderId": "N1",
+      "senderName": "海口海关（洋浦分局）",
+      "senderRole": "CUSTOMS",
+      "payload": {
+        "fileName": "检验检疫证书-FTZ-2026-0001.pdf",
+        "fileSize": 201660,
+        "fileHash": "b49b1ca4a827b4511b605fd4af4e7e271554fe5c5beb4fd0db385847d71695b3",
+        "category": "检验检疫证书",
+        "productId": "FTZ-2026-0001",
+        "note": "新西兰 A2 婴幼儿配方奶粉 批次 NZ2026-0518 的检验检疫证书"
+      },
+      "timestamp": 1796370647769,
+      "nonce": "782403f3-3e76-4ba7-a839-b9e267d2a4ba",
+      "signature": "1ebfbb8306245afd647cda19a7cf06d5b2a24d5419f4e97c9a8e40511cfc09598ac9779d02bad9aa1585bf78cd7c21a2ec3a809549427f04c5c67a697e00ba0a"
+    },
+    "hash": "000dabaa04fcec4f91600e4cfb8f95b5241afe46553096338a2cc41895e90964",
+    "nonce": 1001
+  },
+  {
+    "index": 27,
+    "previousHash": "000dabaa04fcec4f91600e4cfb8f95b5241afe46553096338a2cc41895e90964",
+    "timestamp": 1796370647862,
+    "data": {
+      "id": "TXMX8OPAS9546822",
+      "type": "EVIDENCE_ANCHOR",
+      "senderId": "N3",
+      "senderName": "洋浦港务物流集团有限公司",
+      "senderRole": "LOGISTICS",
+      "payload": {
+        "fileName": "装箱单-FTZ-2026-0001.xlsx",
+        "fileSize": 217080,
+        "fileHash": "a90839252f49a470a4d9b3ab7b7d2ed60c8f63915db90a8d2be6d3ac6353a286",
+        "category": "装箱单",
+        "productId": "FTZ-2026-0001",
+        "note": "新西兰 A2 婴幼儿配方奶粉 批次 NZ2026-0518 的装箱单"
+      },
+      "timestamp": 1796370647769,
+      "nonce": "803a6584-0770-436b-899e-3ce70b495a58",
+      "signature": "5501b47ad2827adf89b045b2d545ce7dcf736e7bc2d86242ba7673357a7cfb6f561f6540a49eaedd8b2f468af3276925d6f2fd361fefb475f52b347691798c05"
+    },
+    "hash": "000ececee36fd250b41c21c64d791a2356511865d6b985f49b731a472fc29d1c",
+    "nonce": 3833
+  },
+  {
+    "index": 28,
+    "previousHash": "000ececee36fd250b41c21c64d791a2356511865d6b985f49b731a472fc29d1c",
+    "timestamp": 1796370647894,
+    "data": {
+      "id": "TXMX8OPAV8338504",
+      "type": "EVIDENCE_ANCHOR",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "fileName": "原产地证书-FTZ-2026-0002.pdf",
+        "fileSize": 186240,
+        "fileHash": "7849f326e1c8bbeac3550dcfade89f5db9facc490935b5d65141e0f8d141502b",
+        "category": "原产地证书",
+        "productId": "FTZ-2026-0002",
+        "note": "越南 高山阿拉比卡咖啡豆 批次 VN2026-042 的原产地证书"
+      },
+      "timestamp": 1796370647876,
+      "nonce": "4ac268a6-3184-4834-9014-0d3d20ad2afc",
+      "signature": "2e32c599ce90956974a62ec63d566eb6a644006d2ad1b80251a97e686ad5b328748a4308019965f243e839c983b82c5b63515809201d613e8b65530ee7a11d0d"
+    },
+    "hash": "0000b1d875d356b6edc6d746d684656564e6046ceb14b1ee9bdca23f1ed86455",
+    "nonce": 4918
+  },
+  {
+    "index": 29,
+    "previousHash": "0000b1d875d356b6edc6d746d684656564e6046ceb14b1ee9bdca23f1ed86455",
+    "timestamp": 1796370647920,
+    "data": {
+      "id": "TXMX8OPAV98C4CEC",
+      "type": "EVIDENCE_ANCHOR",
+      "senderId": "N1",
+      "senderName": "海口海关（洋浦分局）",
+      "senderRole": "CUSTOMS",
+      "payload": {
+        "fileName": "检验检疫证书-FTZ-2026-0002.pdf",
+        "fileSize": 201660,
+        "fileHash": "2b28d71810a9017aff461e7a48d29a3427f9e66e1c4fa59b507610a0f2328d3c",
+        "category": "检验检疫证书",
+        "productId": "FTZ-2026-0002",
+        "note": "越南 高山阿拉比卡咖啡豆 批次 VN2026-042 的检验检疫证书"
+      },
+      "timestamp": 1796370647877,
+      "nonce": "3d712d29-d63d-4600-875e-85fafaccc3f3",
+      "signature": "a352020683b1e96d52fd64704db6613d65e6818f00c29e3093c147db3914e0c4f078cfc3a78154aa5c0e27091993136fc34576c6e662903bdc3d6c26515aae08"
+    },
+    "hash": "000f8533afe390071b8650b7acf547717c1c2726f628db1f84a3fa266dc7456a",
+    "nonce": 3394
+  },
+  {
+    "index": 30,
+    "previousHash": "000f8533afe390071b8650b7acf547717c1c2726f628db1f84a3fa266dc7456a",
+    "timestamp": 1796370647939,
+    "data": {
+      "id": "TXMX8OPAV965148E",
+      "type": "EVIDENCE_ANCHOR",
+      "senderId": "N3",
+      "senderName": "洋浦港务物流集团有限公司",
+      "senderRole": "LOGISTICS",
+      "payload": {
+        "fileName": "装箱单-FTZ-2026-0002.xlsx",
+        "fileSize": 217080,
+        "fileHash": "0879b6687e226527f3745c194f07fe310ed4dcbcb05b86d56843bda72fcadb59",
+        "category": "装箱单",
+        "productId": "FTZ-2026-0002",
+        "note": "越南 高山阿拉比卡咖啡豆 批次 VN2026-042 的装箱单"
+      },
+      "timestamp": 1796370647877,
+      "nonce": "5a6b2bee-4da2-4fba-b6fb-ba1d5a6aa893",
+      "signature": "6a5d38c214dbb9bc59a6f92dcd8cea9280942af40e0934577c80c7529b7123b92eda459502a3927f32f851b2edbfe4df75343212c0f09af251a9e41343dfa400"
+    },
+    "hash": "000a463be4261f2e4bccc37b0262fc8deac62d2c0b151b015063bb76ecef388c",
+    "nonce": 1606
+  },
+  {
+    "index": 31,
+    "previousHash": "000a463be4261f2e4bccc37b0262fc8deac62d2c0b151b015063bb76ecef388c",
+    "timestamp": 1796370647979,
+    "data": {
+      "id": "TXMX8OPAXF63A043",
+      "type": "EVIDENCE_ANCHOR",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "fileName": "原产地证书-FTZ-2026-0003.pdf",
+        "fileSize": 186240,
+        "fileHash": "3d5f2c79b13f3d3391eb17df7a8ba59c2e3017c373c09ff24a4b64746d5016ba",
+        "category": "原产地证书",
+        "productId": "FTZ-2026-0003",
+        "note": "泰国 金枕头榴莲冻肉 批次 TH2026-077 的原产地证书"
+      },
+      "timestamp": 1796370647955,
+      "nonce": "bed5c6e3-6051-42c9-a5ab-f1f488833624",
+      "signature": "b32201ef23c06ed67b5b1fe378fe4f2b5fafc7522aa105f3088c51f3a9b7b51d3da0461a7a5123216db5b8394857ec46e132a66108754d245b729ea724b1a300"
+    },
+    "hash": "000466dddaf93ef57f04eaac9c2828d00ba15a71e7f92fcb77be9a4938b06be7",
+    "nonce": 6198
+  },
+  {
+    "index": 32,
+    "previousHash": "000466dddaf93ef57f04eaac9c2828d00ba15a71e7f92fcb77be9a4938b06be7",
+    "timestamp": 1796370648019,
+    "data": {
+      "id": "TXMX8OPAXG7C367E",
+      "type": "EVIDENCE_ANCHOR",
+      "senderId": "N1",
+      "senderName": "海口海关（洋浦分局）",
+      "senderRole": "CUSTOMS",
+      "payload": {
+        "fileName": "检验检疫证书-FTZ-2026-0003.pdf",
+        "fileSize": 201660,
+        "fileHash": "b7b06643b22581e7bda2697e2f5c7fc53a3eae13f6b2fb65c432b8ac88b7a429",
+        "category": "检验检疫证书",
+        "productId": "FTZ-2026-0003",
+        "note": "泰国 金枕头榴莲冻肉 批次 TH2026-077 的检验检疫证书"
+      },
+      "timestamp": 1796370647956,
+      "nonce": "3d7b8ef7-83d9-4cc5-b64e-754d5e5544ea",
+      "signature": "49ed0183a666d9da1ef6dc97d08bc0a70c23526497fe3fcd1ec87e7b0f67530f8db2aa54b1e7c61cad51f2648684d0fa81c5b713fed8a3d48dfe70eae3f50301"
+    },
+    "hash": "000cf256d1957a7050803788663be6a5abb190a76d2803aea23405e431c1dceb",
+    "nonce": 8826
+  },
+  {
+    "index": 33,
+    "previousHash": "000cf256d1957a7050803788663be6a5abb190a76d2803aea23405e431c1dceb",
+    "timestamp": 1796370648041,
+    "data": {
+      "id": "TXMX8OPAXGF8DAC4",
+      "type": "EVIDENCE_ANCHOR",
+      "senderId": "N3",
+      "senderName": "洋浦港务物流集团有限公司",
+      "senderRole": "LOGISTICS",
+      "payload": {
+        "fileName": "装箱单-FTZ-2026-0003.xlsx",
+        "fileSize": 217080,
+        "fileHash": "29641474cd20af11dbc538f8f316dd14be690facbd0a6de69cf0db8aca039710",
+        "category": "装箱单",
+        "productId": "FTZ-2026-0003",
+        "note": "泰国 金枕头榴莲冻肉 批次 TH2026-077 的装箱单"
+      },
+      "timestamp": 1796370647956,
+      "nonce": "1389304d-4894-4ae7-9f5b-27bfb68b56f1",
+      "signature": "dcec9094afc6eabc216766eeadb90ecc3ec7625fb1759d7c88d1ae6643e413de724630f0d2c20f099d3f0d8d0eddbe7b8ff5fb8d1a7da0a5db3d4f10aea0af02"
+    },
+    "hash": "000cedd837040ba1e7b7ba65f1169f9f9d8bf71cd8fbd0a02eb9629054051d84",
+    "nonce": 3403
+  },
+  {
+    "index": 34,
+    "previousHash": "000cedd837040ba1e7b7ba65f1169f9f9d8bf71cd8fbd0a02eb9629054051d84",
+    "timestamp": 1796628673555,
+    "data": {
+      "id": "TXMXCYBOM95A881A",
+      "type": "PRODUCT_REGISTER",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "132132",
+        "name": "12341234213",
+        "hsCode": "132412341234",
+        "originCountry": "12341234123423",
+        "batchNo": "124312412",
+        "manufacturer": "123412341",
+        "importer": "海南环球优品供应链有限公司",
+        "spec": "131",
+        "quantity": "1321",
+        "unit": "11234"
+      },
+      "timestamp": 1796628673380,
+      "nonce": "c529533d-c692-491a-bec0-40ed075d990f",
+      "signature": "73532f7dd70d3a1f11fbdba1c43198e4dc4d836ab062cdb4921ed2fa361ac305bb27f1a7e806edf9ba617737fc7d63202934f687e81fd282b87aee1d8479a403"
+    },
+    "hash": "000e568b152ed0d58675d97ddd8b806b6e21e83a093af1b381f5568319943928",
+    "nonce": 4595
+  },
+  {
+    "index": 35,
+    "previousHash": "000e568b152ed0d58675d97ddd8b806b6e21e83a093af1b381f5568319943928",
+    "timestamp": 1796629638949,
+    "data": {
+      "id": "TXMXCYWDM5AAAB69",
+      "type": "PRODUCT_REGISTER",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "TESTDEL01",
+        "name": "??????",
+        "hsCode": "0000000000",
+        "originCountry": "???",
+        "batchNo": "TEST-0001",
+        "manufacturer": "????",
+        "importer": "海南环球优品供应链有限公司",
+        "spec": "",
+        "quantity": "",
+        "unit": ""
+      },
+      "timestamp": 1796629638893,
+      "nonce": "6a694c30-c528-4475-9b89-a9f4e63265a9",
+      "signature": "e0792f8baa5a22599106f76cd4d4488683bd1b7abe8ca76878cde73278ef8fb9121d4e73b97c03c303d63554b3397b1e79f5b18d93af07eb05724f7df6bdb80d"
+    },
+    "hash": "0002c88ef641b44c9f221e023187897f1183d9095ad96401b41adf74e08738f9",
+    "nonce": 702
+  },
+  {
+    "index": 36,
+    "previousHash": "0002c88ef641b44c9f221e023187897f1183d9095ad96401b41adf74e08738f9",
+    "timestamp": 1796629646477,
+    "data": {
+      "id": "TXMXCYWJGH82ECD4",
+      "type": "PRODUCT_DELETE",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "TESTDEL01"
+      },
+      "timestamp": 1796629646465,
+      "nonce": "965ca012-25f8-4247-95f2-2d497cb99359",
+      "signature": "55fe8b07715fd8c995fb26a5de3d1bcb4ce6bd2429b1e6d3cc51d026cb7d098c75fd747ef7a5d711a0fe92a4f4c72bb7b82dde8bcd75adac4b2ab8b939037f09"
+    },
+    "hash": "000c84c2c99eaa52018ca531b76a985f91f3e26f967df38e105c705b5349f669",
+    "nonce": 170
+  },
+  {
+    "index": 37,
+    "previousHash": "000c84c2c99eaa52018ca531b76a985f91f3e26f967df38e105c705b5349f669",
+    "timestamp": 1796629706692,
+    "data": {
+      "id": "TXMXCYXTWG4173C0",
+      "type": "PRODUCT_DELETE",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "132132"
+      },
+      "timestamp": 1796629706656,
+      "nonce": "f886ca63-8064-4921-9a6e-4b18d20586c9",
+      "signature": "691fd641ebb3352b36866a858370e64954424f1819d5edcf787f824fa6301c657f7663c62b8afd4cfce577e55c86a91a1eb7ac75570dc21b3a15784acf90c004"
+    },
+    "hash": "0007ab478ed9aa30ce369f7a1f0893148ae51466dc2b193f7173f9afedbf20e8",
+    "nonce": 5016
+  },
+  {
+    "index": 38,
+    "previousHash": "0007ab478ed9aa30ce369f7a1f0893148ae51466dc2b193f7173f9afedbf20e8",
+    "timestamp": 1796629737058,
+    "data": {
+      "id": "TXMXCYYHBY7D49A2",
+      "type": "PRODUCT_REGISTER",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "1155555",
+        "name": "555552",
+        "hsCode": "51555",
+        "originCountry": "5554",
+        "batchNo": "5555",
+        "manufacturer": "5555",
+        "importer": "海南环球优品供应链有限公司",
+        "spec": "44",
+        "quantity": "444",
+        "unit": "4444"
+      },
+      "timestamp": 1796629737022,
+      "nonce": "0ea5bf77-2831-4514-b819-f8cc017e7ec1",
+      "signature": "6d36cc2ef3d63bc9f55b728a039beeca3ea292c56062b34a369fdfd9147d09a0024293d7805a5e6beb2715e1e58d631975e0ebf41a5dd3ba08a98969f4868e0c"
+    },
+    "hash": "000b2d290392eb40a814af2525a460d8d32acc237bd8bc3d50d73d593baf4728",
+    "nonce": 3633
+  },
+  {
+    "index": 39,
+    "previousHash": "000b2d290392eb40a814af2525a460d8d32acc237bd8bc3d50d73d593baf4728",
+    "timestamp": 1796629759947,
+    "data": {
+      "id": "TXMXCYYZ077DDD5F",
+      "type": "PRODUCT_DELETE",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "1155555"
+      },
+      "timestamp": 1796629759927,
+      "nonce": "dbf39297-67e9-407d-b3e9-1771321fcdbb",
+      "signature": "b417b85d1654edb630b13a2c53290b3a2ce2f3e1fec2a1e8477f847bb84dfc67dfaa7d99113b95c6c1d9ff2622b39d7676dc8839170e4e018dc42ceed8754f0a"
+    },
+    "hash": "0006bba860e283d9963b769664ec224e941675736ef6b4fdbba222e8e537ed1e",
+    "nonce": 2442
+  },
+  {
+    "index": 40,
+    "previousHash": "0006bba860e283d9963b769664ec224e941675736ef6b4fdbba222e8e537ed1e",
+    "timestamp": 1796630284947,
+    "data": {
+      "id": "TXMXCZA831762E98",
+      "type": "PRODUCT_REGISTER",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "11111231",
+        "name": "11111124",
+        "hsCode": "1151651413",
+        "originCountry": "251655",
+        "batchNo": "5616161452314",
+        "manufacturer": "221134",
+        "importer": "海南环球优品供应链有限公司",
+        "spec": "55151151324",
+        "quantity": "2551134",
+        "unit": "8515134"
+      },
+      "timestamp": 1796630284909,
+      "nonce": "f0116aff-3590-4971-b1c8-6a28b10ddea0",
+      "signature": "1c661a504dbcc19a2a7f85d235fa07bb7c1fb811f824f944565ba5722553f683294559819a7c70b130b0444ae4675d2d85cfcb4f8a2abc0da59fd48cb9c30a03"
+    },
+    "hash": "000302ea0f503c9346306874c644327236a2106d7d26d162c5db5fe0e52cfc31",
+    "nonce": 5859
+  },
+  {
+    "index": 41,
+    "previousHash": "000302ea0f503c9346306874c644327236a2106d7d26d162c5db5fe0e52cfc31",
+    "timestamp": 1796630290548,
+    "data": {
+      "id": "TXMXCZACF2670EBD",
+      "type": "PRODUCT_DELETE",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "11111231"
+      },
+      "timestamp": 1796630290526,
+      "nonce": "ae9c15d5-62f5-4ea7-b8b6-6c95b347088d",
+      "signature": "ab907f5827619ce2aca5a31eda5e69a4b603ed9cbe0d3ffa4dbb43d6c218c23cce7ecb3db831648cebca6be85a4c469570085d376cf581cd699ea67c2f714a05"
+    },
+    "hash": "0004c84096d0dbfdaccc4ef5e90f386d8ce4ac9c9a8ee2c385f6c7bab8550537",
+    "nonce": 3404
+  },
+  {
+    "index": 42,
+    "previousHash": "0004c84096d0dbfdaccc4ef5e90f386d8ce4ac9c9a8ee2c385f6c7bab8550537",
+    "timestamp": 1796635347397,
+    "data": {
+      "id": "TXMXD2AQAD5E9E9B",
+      "type": "PRODUCT_REGISTER",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "1112",
+        "name": "2314",
+        "hsCode": "2314123",
+        "originCountry": "2134123",
+        "batchNo": "1234",
+        "manufacturer": "1234123",
+        "importer": "海南环球优品供应链有限公司",
+        "spec": "1234123",
+        "quantity": "412341234",
+        "unit": "3214124"
+      },
+      "timestamp": 1796635347354,
+      "nonce": "a019f5dc-f436-4bae-b277-be0c630a5403",
+      "signature": "263aa6c7b8ca0af94e8956d56b26c09e4689de27f75b1b519eae8bb6c8d114230d564fd0fa404a717e23efcacf370630add4eb768e974094f74808d693ef5101"
+    },
+    "hash": "000a40967918cc1860f039be88c1d0b4258f1629646cfd54b8dfce01b2a5960e",
+    "nonce": 4252
+  },
+  {
+    "index": 43,
+    "previousHash": "000a40967918cc1860f039be88c1d0b4258f1629646cfd54b8dfce01b2a5960e",
+    "timestamp": 1796635355535,
+    "data": {
+      "id": "TXMXD2AWL611A878",
+      "type": "PRODUCT_DELETE",
+      "senderId": "N2",
+      "senderName": "海南环球优品供应链有限公司",
+      "senderRole": "TRADER",
+      "payload": {
+        "id": "1112"
+      },
+      "timestamp": 1796635355514,
+      "nonce": "1034ed41-d38c-4e07-be75-252468428f90",
+      "signature": "15024d672fe9f558b81e1009adc1c074ecdadb474d4ada1dc4163e5d6a1486f1bd315297df0c2e0dbdbe8049c977a703a1c64723bfe40af8f911e1869fdf6807"
+    },
+    "hash": "000791f8861fe1e28d99b7331c8bb414aa1a2a7cd8c8acf06943f5f74fdad64b",
+    "nonce": 2549
+  }
+]

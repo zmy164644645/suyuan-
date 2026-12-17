@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>海南自贸港跨境商品溯源与存证平台</title>
+<link rel="icon" type="image/png" href="/assets/favicon-Cl11Uftk.png" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon-DxIfAHuP.png" />
+  <script type="module" crossorigin src="/assets/index-C5gC5X7G.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CW3KoKZB.css">
+</head>
+<body>
+<div id="root"></div>
+<script>
+/* 直接双击 index.html 打开时是 file:// 协议，浏览器会拦截模块脚本与 /api 请求。
+   这里用普通脚本兜底，给出一眼能照着做的启动方式（此时样式也加载不到，故用内联样式）。 */
+if (location.protocol === 'file:') {
+  document.addEventListener('DOMContentLoaded', function () {
+    var tip = document.createElement('div');
+    tip.setAttribute('style', 'position:fixed;inset:0;z-index:9999;background:#f6f7f9;color:#1f2328;font:14px/1.7 -apple-system,"Microsoft YaHei",sans-serif;display:flex;align-items:center;justify-content:center;padding:24px;');
+    tip.innerHTML =
+      '<div style="max-width:680px;background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:28px 32px;">' +
+      '<div style="font-size:18px;font-weight:600;margin-bottom:10px;">前端需要由服务托管，不能双击打开</div>' +
+      '<p style="margin:0 0 14px;color:#4b5563;">浏览器出于安全限制，在 <code>file://</code> 下不会加载模块脚本，也不会请求 <code>/api/*</code>。当前页面是用双击方式打开的，所以看不到任何数据。</p>' +
+      '<div style="background:#f9fafb;border:1px solid #eceef1;border-radius:8px;padding:14px 16px;margin-bottom:16px;">' +
+      '<div style="font-weight:600;margin-bottom:8px;">二选一，任选一种启动方式：</div>' +
+      '<div style="margin-bottom:8px;">① 一体启动（最简单）：项目根目录执行 <code style="background:#eef1f5;padding:1px 6px;border-radius:4px;">npm start</code>，然后访问 <code style="background:#eef1f5;padding:1px 6px;border-radius:4px;">http://127.0.0.1:8080</code></div>' +
+      '<div>② 前后端分开联调：一个终端 <code style="background:#eef1f5;padding:1px 6px;border-radius:4px;">npm start</code>，另一个执行 <code style="background:#eef1f5;padding:1px 6px;border-radius:4px;">npm run dev:front</code>，然后访问 <code style="background:#eef1f5;padding:1px 6px;border-radius:4px;">http://127.0.0.1:5173</code></div>' +
+      '</div>' +
+      '<p style="margin:0;color:#6b7280;font-size:13px;">前端已改为 React + Vite 组件化工程，源码在 <code>frontend/src</code>。</p>' +
+      '</div>';
+    document.body.appendChild(tip);
+  });
+}
+</script>
+</body>
+</html>

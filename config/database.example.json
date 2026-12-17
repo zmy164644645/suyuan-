@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "host": "127.0.0.1",
+  "port": 3306,
+  "user": "root",
+  "password": "请改成你的 MySQL 密码，或用环境变量 DB_PASSWORD 覆盖",
+  "database": "ftz_trace",
+  "connectionLimit": 8,
+  "syncIntervalMs": 3000,
+  "sourceNode": "peer0",
+  "preferDbReads": true
+}

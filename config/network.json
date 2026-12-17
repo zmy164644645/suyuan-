@@ -1,0 +1,81 @@
+{
+  "chainId": "FTP-TRACE-CN-2026",
+  "chainName": "海南自贸港跨境商品溯源联盟链",
+  "genesisTime": "2026-11-01T00:00:00.000Z",
+  "chain": {
+    "provider": "hardhat",
+    "rpcUrl": "http://127.0.0.1:8545",
+    "port": 8545,
+    "chainIdNumber": 31337,
+    "contract": "TraceRegistry",
+    "solidity": "0.8.24"
+  },
+  "consensus": {
+    "algorithm": "Hardhat EVM · PoA 自动出块",
+    "proposeDelayMs": 320,
+    "roundTimeoutMs": 6000,
+    "maxBlockTxs": 64,
+    "syncIntervalMs": 3000
+  },
+  "gateway": {
+    "host": "127.0.0.1",
+    "port": 8080
+  },
+  "members": [
+    {
+      "nodeId": "peer0",
+      "name": "海口海关",
+      "org": "海口海关监管中心",
+      "role": "customs",
+      "roleName": "口岸监管",
+      "ability": "申报受理、查验放行、税单核验",
+      "port": 7001,
+      "color": "#38bdf8",
+      "host": "127.0.0.1"
+    },
+    {
+      "nodeId": "peer1",
+      "name": "洋浦港物流",
+      "org": "洋浦港国际物流有限公司",
+      "role": "logistics",
+      "roleName": "跨境物流",
+      "ability": "提单签发、在途轨迹、温控记录",
+      "port": 7002,
+      "color": "#a78bfa",
+      "host": "127.0.0.1"
+    },
+    {
+      "nodeId": "peer2",
+      "name": "保税仓储",
+      "org": "海南保税仓储服务中心",
+      "role": "warehouse",
+      "roleName": "保税仓储",
+      "ability": "入库核销、库存台账、出库拣配",
+      "port": 7003,
+      "color": "#34d399",
+      "host": "127.0.0.1"
+    },
+    {
+      "nodeId": "peer3",
+      "name": "跨境商户",
+      "org": "海南优选跨境商品有限公司",
+      "role": "merchant",
+      "roleName": "品牌经销",
+      "ability": "产地登记、分销流通、零售签收",
+      "port": 7004,
+      "color": "#fbbf24",
+      "host": "127.0.0.1"
+    },
+    {
+      "nodeId": "peer4",
+      "name": "市场监管",
+      "org": "海南省市场监督管理局",
+      "role": "regulator",
+      "roleName": "监督抽检",
+      "ability": "抽检报告存证、全链只读审计",
+      "port": 7005,
+      "color": "#fb7185",
+      "host": "127.0.0.1"
+    }
+  ]
+}

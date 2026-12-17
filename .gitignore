@@ -1,0 +1,25 @@
+# 运行时数据（各节点账本、密钥、成员表）
+backend/data/
+
+# Hardhat 部署产物：含 5 个成员账户私钥，仅本地演示用，不入库
+chain/deployments/local.json
+chain/cache/
+chain/artifacts/
+
+# 数据库口令：本地配置不入库，模板见 config/database.example.json
+config/database.json
+
+# 依赖与缓存
+node_modules/
+.npm/
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
